@@ -3,7 +3,7 @@
 
 # Core LLM dependencies
 llama-cpp-python==0.2.11
-transformers==4.35.0
+transformers==5.25.0
 torch==2.1.0
 
 # Vector database and embeddings
